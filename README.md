@@ -1,6 +1,6 @@
 
 
-# 📊 Google Play Store Data Analysi
+# 📊 Google Play Store Data Analysis
 
 ## 📌 Project Description
 
